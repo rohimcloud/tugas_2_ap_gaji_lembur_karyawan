@@ -50,3 +50,28 @@ Hitung gaji lembur (gajiPokok × persenLembur)
 Hitung total penghasilan (gajiPokok + gajiLembur)
 ↓
 Tampilkan ke layar (console)
+```
+## ✅ Contoh Output
+```text
+Masukkan Golongan (A/B/C): B
+Masukkan Jam Lembur (>=0): 3
+
+=========== RINCIAN PENGHASILAN ===========
+Golongan                : B
+Gaji Pokok              : Rp6.500.000,00
+Jam Lembur              : 3 jam
+Persentase Lembur       : 34 %
+Gaji Lembur             : Rp2.210.000,00
+--------------------------------------------
+TOTAL PENGHASILAN       : Rp8.710.000,00
+============================================
+```
+## 🛠 Cara Menjalankan Program
+```sh
+javac GajiLemburKaryawan.java
+```
+## 📚 Teknologi yang digunakan
+
+- Java Standard Edition
+- Console Input (Scanner)
+- NumberFormat untuk format mata uang Rupiah
